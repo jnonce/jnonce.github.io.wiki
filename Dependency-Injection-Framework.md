@@ -11,6 +11,9 @@ Scopes are a tree.  There's one common root scope but any number of possible chi
 
 I'd prefer to define all the scopes I'll be using up front at the start of the application.
 
+A typical graph would be:
+
+
 I could imagine this looking as such:
 
 ```cs
