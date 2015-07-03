@@ -1,7 +1,5 @@
-Dependency Injection
-====================
 
-These are the things I want from a dependency framework.  There are a few problems I've seen with typical DI systems: see **TODO**.
+These are the things I want from a dependency framework.  There are a few problems I've seen with typical DI systems: see [[Dependency Injection Problems]].
 
 Define Scopes
 -------------
@@ -112,24 +110,3 @@ their scope and are disposed at the end of the scope.
 Scopes provide methods to open nested scopes, who should have been defined during application
 start.  Opening a nested scope does not trigger a registration check; the root scope handled
 all of that already.
-
-
-
-
-
-
-
-
-
-
-   d
-
-   d
-
-   d
-
-   d
-
-   d
-
-   d
